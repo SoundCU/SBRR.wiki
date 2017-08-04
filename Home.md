@@ -42,8 +42,6 @@ Manifest:
  * LIB.GENERAL.PRO : Common set of procedures to prevent from having to reinvent the 
                      wheel or, worse, copy and paste of code.
    - #INCLUDE in procedure area of SHAREDBRANCH.CUSTOMFORMS, SBRR, SBRR.EOD.CLEAR
-      
- * SBRR.README : You are reading this file right now. No need to install this.
    
  * LIB.NULL.DEF : Defines NULL as a constant for all data types.
    - #INCLUDE in DEFINE division of SHAREDBRANCH.CUSTOMFORMS, SBRR, SBRR.EOD.CLEAR
