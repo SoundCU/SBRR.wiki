@@ -49,8 +49,6 @@ Manifest:
 Notes:
  * SHAREDBRANCH.CUSTOMFORMS must be a subroutine repgen
     - Use the directive 'SUBROUTINE DEMAND CUSTOMFORMSWINDOWS' just before setting the TARGET Record.
- * SHAREDBRANCH.CUSTOMFORMS must be a subroutine repgen
-    - Use the directive 'SUBROUTINE DEMAND CUSTOMFORMSWINDOWS' just before setting the TARGET Record.
     
     - All receipt related activity must take place in the SETUP division of 
       SHAREDBRANCH.CUSTOMFORMS. Checks are not reprinted with this, so check printing
